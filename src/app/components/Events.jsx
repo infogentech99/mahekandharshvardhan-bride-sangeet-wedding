@@ -250,8 +250,8 @@ export default function Events() {
 
            <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
             <b> Baraat Swagat -</b> 5:15 pm 
-            {/* <br /> */}
-            {/* <b> Reception  -</b> 6:15 pm */}
+             <br />
+             <b> Reception  -</b> 6:15 pm
            
           </p>
           {/* <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg mt-2 text-center leading-4">
